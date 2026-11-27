@@ -1,45 +1,19 @@
-# Landing Page - Médico
+# Consultório Dr. Wilfredo Finck Jr.
 
-![STATUS](http://img.shields.io/static/v1?label=STATUS&message=CONCLUIDO&color=GREEN&style=for-the-badge)
+Site institucional de psiquiatria com apresentação do médico, tratamentos, artigos e informações de contato.
 
-## 💻 Sobre o projeto
+A página utiliza [styles.css](styles.css) e [script.js](script.js). Em uma mudança de domínio, revise as URLs de [sitemap.xml](sitemap.xml) e [robots.txt](robots.txt).
 
-Esta é uma Landing Page responsiva desenvolvida para profissionais da saúde. O objetivo do projeto é apresentar serviços médicos e facilitar o contato com pacientes através de uma interface intuitiva.
+## Executar localmente
 
-Principais características:
-* Design Responsivo (Mobile e Desktop)
-* Interface limpa e direta
-* Seções de Serviços, Sobre e Contato
+Na raiz do projeto, inicie um servidor estático com Python 3:
 
-## 🎨 Layout
+```sh
+python -m http.server 8000
+```
 
-O layout foi desenvolvido focando na acessibilidade e clareza das informações.
-*(Se quiser, adicione uma imagem ou gif do projeto aqui)*
+Abra http://localhost:8000 no navegador.
 
-## 🛠 Tecnologias Utilizadas
+## Publicação na Vercel
 
-* HTML5
-* CSS3
-* JavaScript
-* Git
-
-## ⚙️ Funcionalidades
-
-- [x] Apresentação do perfil profissional
-- [x] Listagem de especialidades
-- [x] Botões de contato rápido (WhatsApp/Telefone)
-- [x] Mapa de localização
-- [x] Formulário de contato visual
-
-## 🚀 Como executar o projeto
-
-Para rodar o projeto localmente, siga os passos abaixo no seu terminal:
-
-```bash
-# Clone este repositório
-git clone [https://github.com/CaioHenryxz/landing-page---medico-.git](https://github.com/CaioHenryxz/landing-page---medico-.git)
-
-# Acesse a pasta do projeto
-cd landing-page---medico-
-
-# Abra o arquivo index.html no seu navegador preferido
+Importe o repositório, use a raiz como diretório do projeto e selecione o preset **Other**. Deixe o comando de build vazio e use `.` como diretório de saída. O arquivo de entrada é [index.html](index.html).
